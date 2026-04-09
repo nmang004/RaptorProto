@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raptor — {{ domain }}</title>
+<style>
+{{ css }}
+</style>
+</head>
+<body>
+<div class="app-layout">
+    {{ header_html }}
+
+    <main class="main-content">
+        <div id="tab-overview" class="tab-content active">
+            {{ tab_overview_html }}
+        </div>
+        <div id="tab-issues" class="tab-content">
+            {{ tab_issues_html }}
+        </div>
+        <div id="tab-pages" class="tab-content">
+            {{ tab_pages_html }}
+        </div>
+        <div id="tab-structure" class="tab-content">
+            {{ tab_structure_html }}
+        </div>
+    </main>
+</div>
+
+<script>
+function switchTab(name, el) {
+    document.querySelectorAll('.tab-content').forEach(function(t) { t.classList.remove('active'); });
+    document.querySelectorAll('.nav-item').forEach(function(t) { t.classList.remove('active'); });
+    document.getElementById('tab-' + name).classList.add('active');
+    el.classList.add('active');
+}
+{{ tab_scripts }}
+</script>
+</body>
+</html>

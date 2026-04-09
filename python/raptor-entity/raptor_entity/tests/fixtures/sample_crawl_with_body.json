@@ -1,0 +1,159 @@
+{
+  "raptor_version": "0.1.0",
+  "crawl_metadata": {
+    "domain": "example-pest-control.com",
+    "seed_url": "https://example-pest-control.com",
+    "crawl_date": "2026-03-01T15:30:00Z",
+    "duration_ms": 2100,
+    "pages_discovered": 3,
+    "pages_crawled": 3,
+    "pages_skipped_robots": 0,
+    "pages_errored": 0,
+    "settings": {
+      "seed_url": "https://example-pest-control.com",
+      "max_depth": 10,
+      "max_pages": 500,
+      "concurrency": 3,
+      "delay_ms": 250,
+      "user_agent": "Raptor/0.1.0 (SEO audit tool)",
+      "ignore_robots": false,
+      "follow_subdomains": false,
+      "timeout_seconds": 15,
+      "generate_html": true,
+      "output_path": null,
+      "json_compact": false,
+      "include_body_text": true,
+      "summary_only": false,
+      "generate_csv": false
+    }
+  },
+  "export_settings": {
+    "include_body_text": true,
+    "summary_only": false,
+    "format": "pretty"
+  },
+  "pages": [
+    {
+      "url": "https://example-pest-control.com/services/mosquito-control",
+      "status": 200,
+      "redirect_chain": null,
+      "response_time_ms": 180,
+      "content_type": "text/html",
+      "depth": 1,
+      "title": "Mosquito Control Houston | Example Pest Control",
+      "meta_description": "Professional mosquito treatment and prevention in Houston TX.",
+      "meta_robots": "index, follow",
+      "canonical": "https://example-pest-control.com/services/mosquito-control",
+      "h1": ["Houston Mosquito Control Services"],
+      "headings": [
+        {"level": 2, "text": "Why Choose Us"},
+        {"level": 2, "text": "Our Treatment Process"}
+      ],
+      "word_count": 320,
+      "body_text": "Houston Mosquito Control Services. We provide professional mosquito control and mosquito treatment in the Houston, Texas area. Our certified technicians serve Midtown, The Heights, River Oaks, and Sugar Land. Example Pest Control has been protecting Houston families since 2005. Our integrated pest management approach includes yard inspection, targeted mosquito spraying, and standing water elimination. We also offer termite control and rodent control services. Call us today for a free quote. The EPA recommends professional mosquito treatment for effective control. Our fumigation services are safe for children and pets.",
+      "internal_links": [
+        {"url": "https://example-pest-control.com/services", "anchor": "All Services", "nofollow": false},
+        {"url": "https://example-pest-control.com/contact", "anchor": "Get a Quote", "nofollow": false}
+      ],
+      "external_links": [
+        {"url": "https://www.epa.gov/mosquitoes", "anchor": "EPA guidelines", "nofollow": true}
+      ],
+      "images": [],
+      "schema_types": ["Service"],
+      "og_tags": {"og:title": "Mosquito Control Houston"},
+      "content_hash": "abc123"
+    },
+    {
+      "url": "https://example-pest-control.com/services/termite-control",
+      "status": 200,
+      "redirect_chain": null,
+      "response_time_ms": 190,
+      "content_type": "text/html",
+      "depth": 1,
+      "title": "Termite Control Houston | Example Pest Control",
+      "meta_description": "Expert termite inspection and treatment in Houston TX.",
+      "meta_robots": "index, follow",
+      "canonical": "https://example-pest-control.com/services/termite-control",
+      "h1": ["Houston Termite Control Services"],
+      "headings": [
+        {"level": 2, "text": "Termite Warning Signs"},
+        {"level": 2, "text": "Our Inspection Process"}
+      ],
+      "word_count": 280,
+      "body_text": "Houston Termite Control Services. Example Pest Control provides expert termite inspection and termite treatment for homes and businesses in Houston, Texas. Subterranean termites cause billions of dollars in damage annually across the United States. Our baiting systems and liquid treatments protect your property. We serve the Greater Houston area. Contact us for a free termite inspection.",
+      "internal_links": [
+        {"url": "https://example-pest-control.com/services", "anchor": "All Services", "nofollow": false}
+      ],
+      "external_links": [],
+      "images": [],
+      "schema_types": ["Service"],
+      "og_tags": {"og:title": "Termite Control Houston"},
+      "content_hash": "def456"
+    },
+    {
+      "url": "https://example-pest-control.com/locations/houston",
+      "status": 200,
+      "redirect_chain": null,
+      "response_time_ms": 150,
+      "content_type": "text/html",
+      "depth": 1,
+      "title": "Pest Control in Houston TX | Example Pest Control",
+      "meta_description": "Serving all Houston neighborhoods for pest control.",
+      "meta_robots": "index, follow",
+      "canonical": "https://example-pest-control.com/locations/houston",
+      "h1": ["Pest Control in Houston, Texas"],
+      "headings": [
+        {"level": 2, "text": "Neighborhoods We Serve"},
+        {"level": 2, "text": "Why Houston Needs Pest Control"}
+      ],
+      "word_count": 250,
+      "body_text": "Pest Control in Houston, Texas. Example Pest Control serves all Houston neighborhoods including Midtown, The Heights, River Oaks, Montrose, Sugar Land, Katy, and The Woodlands. Houston's warm and humid climate creates ideal conditions for mosquitoes, termites, cockroaches, and rodents. We offer residential and commercial pest control services. Our team has over 15 years of experience serving the Greater Houston area.",
+      "internal_links": [
+        {"url": "https://example-pest-control.com/", "anchor": "Home", "nofollow": false}
+      ],
+      "external_links": [],
+      "images": [],
+      "schema_types": ["LocalBusiness"],
+      "og_tags": {"og:title": "Pest Control Houston TX"},
+      "content_hash": "ghi789"
+    }
+  ],
+  "issues": {
+    "duplicate_content": [],
+    "redirect_chains": [],
+    "missing_titles": [],
+    "missing_meta_descriptions": [],
+    "missing_h1": [],
+    "multiple_h1": [],
+    "broken_links": [],
+    "orphan_pages": [],
+    "images_missing_alt": []
+  },
+  "summary": {
+    "total_pages": 3,
+    "by_status": {"200": 3},
+    "avg_response_time_ms": 173,
+    "avg_word_count": 283,
+    "total_internal_links": 4,
+    "total_external_links": 1,
+    "total_images": 0,
+    "images_without_alt": 0,
+    "pages_with_schema": 3,
+    "pages_missing_title": 0,
+    "pages_missing_meta_desc": 0,
+    "pages_missing_h1": 0,
+    "pages_with_multiple_h1": 0,
+    "duplicate_content_groups": 0,
+    "redirect_chains_over_1_hop": 0,
+    "orphan_pages": 0,
+    "health_score": 100,
+    "grade": "A",
+    "grade_verdict": "Excellent",
+    "total_issues": 0,
+    "critical_issues": 0,
+    "warning_issues": 0,
+    "info_issues": 0,
+    "response_time_p50_ms": 180,
+    "response_time_p95_ms": 190
+  }
+}

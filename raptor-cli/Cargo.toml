@@ -1,0 +1,37 @@
+[package]
+name = "raptor-cli"
+version = "0.2.0"
+edition = "2021"
+description = "CLI interface for the Raptor SEO toolkit"
+license = "MIT"
+repository = "https://codeberg.org/ZenithDevHQ/Raptor"
+homepage = "https://codeberg.org/ZenithDevHQ/Raptor"
+authors = ["ZenithDevHQ"]
+keywords = ["seo", "crawler", "audit", "cli"]
+categories = ["command-line-utilities", "web-programming"]
+readme = "../README.md"
+
+[[bin]]
+name = "raptor"
+path = "src/main.rs"
+
+[features]
+default = ["cloudflare"]
+cloudflare = ["raptor-core/cloudflare"]
+
+[dependencies]
+raptor-core = { path = "../raptor-core" }
+clap = { version = "4", features = ["derive"] }
+indicatif = "0.17"
+console = "0.15"
+tokio = { version = "1", features = ["full"] }
+tracing = "0.1"
+tracing-subscriber = "0.3"
+anyhow = "1"
+which = "7"
+serde_json = "1"
+chrono = "0.4"
+url = "2"
+dialoguer = "0.11"
+reqwest = { version = "0.12", features = ["json"] }
+dotenvy = "0.15"

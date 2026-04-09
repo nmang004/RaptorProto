@@ -1,0 +1,40 @@
+[package]
+name = "raptor-core"
+version = "0.2.0"
+edition = "2021"
+description = "Core crawling engine for the Raptor SEO toolkit"
+license = "MIT"
+repository = "https://codeberg.org/ZenithDevHQ/Raptor"
+homepage = "https://codeberg.org/ZenithDevHQ/Raptor"
+authors = ["ZenithDevHQ"]
+keywords = ["seo", "crawler", "audit", "html", "web"]
+categories = ["command-line-utilities", "web-programming"]
+readme = "../README.md"
+
+[lib]
+name = "raptor_core"
+path = "src/lib.rs"
+
+[features]
+default = ["cloudflare"]
+cloudflare = []
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+reqwest = { version = "0.12", features = ["gzip", "brotli", "json"] }
+scraper = "0.20"
+url = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+texting_robots = "0.2"
+minijinja = { version = "2", features = ["builtins"] }
+dashmap = "6"
+anyhow = "1"
+thiserror = "2"
+tracing = "0.1"
+chrono = { version = "0.4", features = ["serde"] }
+quick-xml = "0.37"
+
+[dev-dependencies]
+serial_test = "3"

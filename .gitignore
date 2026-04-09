@@ -1,0 +1,37 @@
+# Build
+/target
+
+# Crawl output files
+crawl-*.json
+crawl-*.html
+extract-*.json
+linkgraph-*.html
+screenshot-*.png
+
+# Screenshots and images from dev/testing
+*.png
+
+# Playwright MCP logs
+.playwright-mcp/
+
+# Claude Code local settings
+.claude/
+
+# Python
+python/.venv/
+python/**/__pycache__/
+python/**/*.egg-info/
+python/**/.pytest_cache/
+python/raptor-entity/*.html
+python/raptor-fossil/*.html
+
+# Environment and secrets
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Worktrees
+.worktrees/

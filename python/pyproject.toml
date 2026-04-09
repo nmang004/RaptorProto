@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "raptor-link"
+version = "0.1.0"
+description = "Internal link graph visualization for the Raptor SEO toolkit"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+    { name = "ZenithDevHQ" },
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Internet :: WWW/HTTP",
+]
+dependencies = [
+    "networkx>=3.0",
+    "scipy>=1.10",
+    "raptor-common>=0.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+
+[project.scripts]
+raptor-link = "raptor_link.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["raptor_link/tests"]
+
+[project.urls]
+Homepage = "https://codeberg.org/ZenithDevHQ/Raptor"
+Repository = "https://codeberg.org/ZenithDevHQ/Raptor"
+Issues = "https://codeberg.org/ZenithDevHQ/Raptor/issues"

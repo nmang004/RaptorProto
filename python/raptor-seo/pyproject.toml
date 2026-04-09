@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "raptor-seo"
+version = "0.1.0"
+description = "Raptor SEO toolkit — all Python tools in one install"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+    { name = "ZenithDevHQ" },
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Programming Language :: Python :: 3",
+    "Topic :: Internet :: WWW/HTTP",
+]
+dependencies = [
+    "raptor-common>=0.1.0",
+    "raptor-entity>=0.1.0",
+    "raptor-link>=0.1.0",
+    "raptor-fossil>=0.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+
+[project.urls]
+Homepage = "https://codeberg.org/ZenithDevHQ/Raptor"
+Repository = "https://codeberg.org/ZenithDevHQ/Raptor"
+
+[project.scripts]
+raptor-install-binary = "raptor_seo.install:main"
+
+[tool.pytest.ini_options]
+testpaths = ["raptor_seo/tests"]
