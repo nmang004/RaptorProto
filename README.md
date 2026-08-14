@@ -4,6 +4,8 @@
 
 RaptorProto is a proof of concept for a fully autonomous SEO pipeline: crawl any website, render JavaScript-heavy pages via Cloudflare Browser Rendering, and feed structured audit data directly to Claude for intelligent analysis, recommendations, and ongoing monitoring -- all orchestrated through a REST API and MCP (Model Context Protocol) integration.
 
+Built by [Nick Mangubat](https://github.com/nmang004), founder of [Ravana Solutions](https://www.ravanasolutions.com), a Norfolk, Virginia web design and SEO studio. This prototype grew into Raptor, the audit toolkit behind every Ravana engagement — read the full story in the [Raptor case study](https://www.ravanasolutions.com/portfolio/raptor).
+
 ```
   ┌─────────────────────────────────────────────────────────────────┐
   │                                                                 │
